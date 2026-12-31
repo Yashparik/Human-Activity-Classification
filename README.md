@@ -1,4 +1,4 @@
-# Human Action Recognition using Deep Learning
+# Human Activity Classification using Deep Learning
 
 ## Project Overview
 A deep learning project that classifies human actions into two categories:
