@@ -1,14 +1,14 @@
 # Human Activity Classification using Deep Learning
 
 ## Project Overview
-A deep learning project that classifies human actions into two categories:
+This project classifies human activities into two categories:
 - Standing
 - Walking
 
 ## Model
-- MobileNetV2 (Transfer Learning)
+- MobileNetV2
+- Transfer Learning
 - Fine-tuning
-- TensorFlow / Keras
 
 ## Technologies Used
 - Python
@@ -18,8 +18,14 @@ A deep learning project that classifies human actions into two categories:
 - Matplotlib
 - Jupyter Notebook
 
-## Dataset
-Human Action Recognition dataset.
+## Project Files
+- human_activity_classification.ipynb – Main notebook
+- standing_walking_classifier.keras – Trained model
+- requirements.txt – Dependencies
+- .gitignore – Git ignore configuration
+
+## Model Performance
+Best validation accuracy: 71.81%
 
 ## Objective
-To build an image classification model that recognizes whether a person is standing or walking.
+To develop a deep learning model that identifies whether a person is standing or walking from images.
